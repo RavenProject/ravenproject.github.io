@@ -81,3 +81,7 @@
 - name: OKMINER 
   url: https://okminer.com
   twitter: '@OkminerPool'
+
+- name: HashHaven.eu
+  url: https://hashhaven.eu/
+  twitter: ''
